@@ -1,0 +1,44 @@
+Online uyarlama durumu (oyunda denenmedi)
+
+UYARLANDI
+- Asker maasi: her oyuncunun kendi liderlik yetenegi kullanilir.
+- Gunluk maas: 24 oyun saatinde bir odenir.
+- Takvim ve mevsimler.
+- Kultur yayilmasi: kultur raporu sunucudan guncellenir, gonullu karisimi online da isler.
+- Koy isyanlari: sunucuda isler, herkese mesaj gider, lordlar bastirir. Oyuncular isyancilarla savasamaz.
+- Lord yapay zekasi ve savas yorgunlugu: oyuncu partileri de hesaba katilir.
+- Savas yapay zekasi: ayri savas sunucusundaki saha savaslarina eklendi (en riskli parca).
+
+YAPILAMADI (Warband Together'da on kosulu yok)
+- Cocuk sistemi: flort ve evlilik online kaydedilmiyor.
+- Kraliyet askeri tasarlama: oyuncu krallik kuramiyor.
+- Gocmen kafilesi gorevi: lordlar online gorev vermiyor.
+- Komutan dusunce panik: savas sunucusunda askerler hic kacmiyor.
+
+SAVASA YARDIM (oyunda denenmedi)
+- Arkadasinin savastigi dusmanin uzerine yuruyunce Warband savas ekrani (join_battle) cikar: Charge the enemy ya da Leave.
+- Yardima gelen kendi ordusuyla katilir, kayip ve XP kendi partisine islenir.
+- Iki oyuncu da KUR.bat ile yeniden derlemeli.
+
+KRALLIGA KATILMA (oyunda denenmedi)
+- Salonda kral ya da lordla konusup vasal yemini et veya parali asker sozlesmesi al.
+- Krallik her oyuncu icin ayri kaydedilir; dusman krallik sana dusman olur, dost lordlar savasina katilir.
+- Ayrilma: lorddan yemin cozdurme.
+- Sozlesme 30 gunde bir yenileme sorar, yeminden donunce kral iliskisi -20, maresal ordu toplarken mesaj gelir.
+- Vasal: kral iliskisi 5+ olunca bir koy timari, vergisi otomatik gelir.
+- Yemini bozarsan eski krallik 30 gun dusman olur.
+- Maresal ordusuna yakin durursan gunluk nam ve iliski.
+- Kale timari: kral iliskisi 15+. Sehir timari: 30+ (derlenmedi, oyunda denenmedi).
+- Henuz yok: lord gorevleri, isyanci/kendi kralligin.
+- Iki oyuncu da KUR.bat ile yeniden derlemeli.
+
+HARITADA KONUSMA (oyunda denenmedi)
+- Karsilasma menusunde Talk secenegi; konusma bitince sunucuya yeniden baglanir.
+- Iliski ve krallik yemini kaydedilir; altin, asker, esir ve teslim olma sonuclari henuz kaydedilmez.
+- Dost partiye varinca konusma ekrani direkt acilir. Ayni partiyle 12 saat icinde tekrar karsilasinca menu cikar.
+
+KONUSMADA ALTIN, ASKER VE ESIR (derlenmedi, oyunda denenmedi)
+- Haritada parti konusmasinda alinan ve verilen altin, asker ve esir online karaktere islenir.
+- Teslim olma ve tum partinin katilmasi henuz kaydedilmez.
+- Iki oyuncu da KUR.bat ile yeniden derlemeli.
+

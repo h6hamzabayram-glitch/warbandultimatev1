@@ -1,0 +1,32 @@
+name: Modu derle
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  derle:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python 2.7 kur
+        run: choco install python2 -y --no-progress
+      - name: Warband Together v0.0.91 indir
+        run: |
+          $ProgressPreference = "SilentlyContinue"
+          Invoke-WebRequest https://github.com/Night1099/WarbandTogether/releases/download/v0.0.91/WarbandTogether-v0.0.91.zip -OutFile surum.zip
+          Expand-Archive surum.zip -DestinationPath paket
+      - name: Modu derle
+        run: |
+          $env:WB_EXPORT = "$pwd/paket/Modules/NativeCoop/" -replace "\\", "/"
+          C:\Python27\python.exe wse2work\Native-Coop-master\run_module_build.py
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          C:\Python27\python.exe ceviri\turkce_ekle.py paket\Modules\NativeCoop
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+      - name: Kopru.exe derle
+        run: |
+          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /codepage:65001 /target:winexe /out:paket\Kopru.exe /r:System.Windows.Forms.dll /r:System.Drawing.dll oda_koprusu\Kopru.cs
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          Copy-Item oda_koprusu\ayar.txt, ceviri\TURKCE.bat, ceviri\turkce_birlestir.ps1 paket
+      - uses: actions/upload-artifact@v4
+        with:
+          name: warband-ultimate
+          path: paket

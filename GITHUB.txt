@@ -1,0 +1,13 @@
+1. GitHub'da PRIVATE (gizli) bir depo ac. Temel modun lisansi yok, herkese acik yapma.
+2. GitHub Desktop ile bu klasorun tamamini depoya yukle (.github klasoru dahil).
+3. Actions > "Modu derle" bitince alttaki warband-ultimate dosyasini indir.
+4. Icindekileri Warband klasorune cikar (once yedek al), TURKCE.bat'i bir kez calistir, Kopru.exe'yi ac.
+
+WORKER (bir kez; adres su an "Hello World!" donduruyor)
+1. Cloudflare > My Profile > API Tokens > "Edit Cloudflare Workers" sablonuyla token olustur.
+2. GitHub deposu > Settings > Secrets and variables > Actions:
+   CLOUDFLARE_API_TOKEN ve CLOUDFLARE_ACCOUNT_ID ekle.
+3. Actions > "Worker yayinla" > Run workflow.
+4. Cloudflare > warbandultimate > Settings > Variables and Secrets:
+   TURN_KEY_ID ve TURN_TOKEN degerlerini Secret olarak ekle (Cloudflare Realtime > TURN).
+5. Adres "Warband Co-op" yaziyorsa tamam.

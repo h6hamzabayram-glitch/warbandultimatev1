@@ -1,0 +1,10 @@
+BIR KEZ (hazirlayan)
+1. worker.js yayinda olsun; TURN_KEY_ID, TURN_TOKEN tanimli.
+2. ayar.txt: sunucu.
+3. derle.bat -> Kopru.exe
+
+HERKES
+1. Warband Together dosyalarini Warband klasorune cikar (once yedek al).
+2. Kopru.exe ve ayar.txt de ayni klasore.
+3. Kopru.exe: "Oda Kur" veya kodu yazip "Odaya Katil".
+4. Acilan oyunda Multiplayer -> Join a Game -> LAN -> CoopCampaign.

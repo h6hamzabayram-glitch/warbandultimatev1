@@ -1,0 +1,10 @@
+Temel: Night1099/WarbandTogether v0.0.91 (lisans dosyasi yok: kendinize saklayin, izinsiz dagitmayin).
+Eklenen: mod ozelliklerin (cocuk, takvim, gunluk butce, asker tasarlama, kraliyet askerleri, isyan vb.)
+
+KURULUM
+1. Python 2.7'yi C:\Python27 klasorune kur.
+2. Bu zip'i bos bir klasore cikar ve KUR.bat'i calistir.
+3. Worker adresi koda gomulene kadar Warband klasorundeki ayar.txt icine sunucu adresini yaz.
+4. Kopru.exe'yi ac: biri "Oda Kur", digeri kodla "Odaya Katil".
+
+Iki oyuncu da ayni adimlari yapar.
